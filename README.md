@@ -35,6 +35,11 @@ Counts visitors, queue length and busy areas from live store cameras, on a small
 ### Fuse 2048: private
 A puzzle game for Android in Kotlin and Jetpack Compose, with a Swift version for iOS in progress.
 
+## Open source
+
+- [ezdxf](https://github.com/mozman/ezdxf), a Python library for CAD drawings: fixed springs and other spirals missing from drawings and R12 exports ([merged](https://github.com/mozman/ezdxf/pull/1610))
+- [pdf-lib](https://github.com/cantoo-scribe/pdf-lib), a TypeScript library for PDFs: fixed drop-downs and lists that saved the wrong value ([commit](https://github.com/cantoo-scribe/pdf-lib/commit/1c38248f))
+
 ## What I work with
 
 | | |
