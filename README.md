@@ -39,6 +39,9 @@ A puzzle game for Android in Kotlin and Jetpack Compose, with a Swift version fo
 
 - [ezdxf](https://github.com/mozman/ezdxf), a Python library for CAD drawings: fixed springs and other spirals missing from drawings and R12 exports ([merged](https://github.com/mozman/ezdxf/pull/1610))
 - [pdf-lib](https://github.com/cantoo-scribe/pdf-lib), a TypeScript library for PDFs: fixed drop-downs and lists that saved the wrong value ([commit](https://github.com/cantoo-scribe/pdf-lib/commit/1c38248f))
+- [svg.js](https://github.com/svgdotjs/svg.js), a JavaScript library for drawing and animating graphics: fixed shapes turning upside down during animations, and flips around zero ([merged](https://github.com/svgdotjs/svg.js/pull/1360), [merged](https://github.com/svgdotjs/svg.js/pull/1361))
+- [node-cron](https://github.com/node-cron/node-cron), a job scheduler for Node.js: schedules that can never run are now rejected ([merged](https://github.com/node-cron/node-cron/pull/683))
+- [cron-parser](https://github.com/harrisiirak/cron-parser), a library that reads job schedules: fixed Sunday being picked twice as often as other days ([merged](https://github.com/harrisiirak/cron-parser/pull/530))
 
 ## What I work with
 
